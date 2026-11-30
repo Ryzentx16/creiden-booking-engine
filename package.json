@@ -1,0 +1,21 @@
+{
+  "name": "creiden-booking-engine",
+  "version": "1.0.0",
+  "description": "Creiden Tech Challenge CS track: booking API",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test",
+    "race": "node tests/race.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "better-sqlite3": "^13.2.0",
+    "express": "^4.22.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
